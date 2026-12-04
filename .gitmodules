@@ -1,0 +1,3 @@
+[submodule "htdocs/custom/asaas"]
+	path = htdocs/custom/asaas
+	url = https://github.com/Fevernov/Asaas.git
